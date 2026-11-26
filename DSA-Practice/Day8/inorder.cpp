@@ -1,3 +1,4 @@
+//inorder
 struct Node {
     int data;
     Node* left;
