@@ -1,3 +1,5 @@
+//preorder
+
 struct Node {
     int data;
     Node* left;
