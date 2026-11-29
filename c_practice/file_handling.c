@@ -1,7 +1,7 @@
 // File Handling
 int main() {
     FILE *fptr;
-    char name[50];
+    char name[60];
     int marks;
 
     fptr = fopen("student.txt", "w");
