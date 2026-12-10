@@ -1,4 +1,4 @@
-//primenumber
+//prime 
 int main() {
     int n, i, flag = 1;
 
