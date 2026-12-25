@@ -18,7 +18,7 @@ int main() {
     if (flag)
         printf("Prime number\n");
     else
-        printf("Not a prime number\n");
+        printf("Not  prime number\n");
 
     return 0;
 }
